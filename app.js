@@ -161,6 +161,12 @@ byId("start-form").addEventListener("submit", (event) => {
   settings = { category: byId("category").value, count: byId("count").value };
   startRound();
 });
+byId("flagship-start").addEventListener("click", () => {
+  byId("category").value = "flagships";
+  byId("count").value = "30";
+  updatePoolInfo();
+  byId("start-form").requestSubmit();
+});
 byId("category").addEventListener("change", updatePoolInfo);
 byId("count").addEventListener("change", updatePoolInfo);
 byId("next").addEventListener("click", () => {

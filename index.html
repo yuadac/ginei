@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1422">
-  <meta name="description" content="旧アニメ版と作品の基本情報を、Wikipedia出典付きの4択クイズで楽しむ非公式の銀河英雄伝説クイズ。">
+  <meta name="description" content="提督と旗艦の30問を含む、Wikipedia出典付きの非公式銀河英雄伝説4択クイズ。旧アニメ版と作品の基本情報を楽しめます。">
   <title>銀河英雄伝説クイズ | 星々の記録</title>
   <link rel="stylesheet" href="./style.css">
   <script src="./questions.js" defer></script>
@@ -45,25 +45,28 @@
                   <option value="animation">旧アニメ版</option>
                   <option value="world">原作・世界観</option>
                   <option value="characters">登場人物</option>
+                  <option value="flagships">提督と旗艦 · 30問</option>
                 </select>
               </label>
               <label for="count">問題数
                 <select id="count" name="count">
                   <option value="5">5問 · 気軽に</option>
                   <option value="10" selected>10問 · じっくり</option>
+                  <option value="30">30問 · 提督と旗艦にも</option>
                   <option value="all">全問 · 総点検</option>
                 </select>
               </label>
             </div>
             <p id="pool-info" class="muted"></p>
             <button type="submit" class="primary">クイズをはじめる <span aria-hidden="true">→</span></button>
+            <button id="flagship-start" type="button" class="secondary">提督と旗艦・30問に挑戦 →</button>
             <p class="small muted">問題と選択肢は、挑戦ごとにシャッフルされます。</p>
           </form>
           <aside class="briefing">
             <p class="eyebrow">BEFORE YOU DEPART</p>
             <h2>このクイズについて</h2>
-            <p>1988〜2000年に展開された旧アニメ版と、原作・人物の基本情報を対象にしています。<span lang="en">Die Neue These</span>の制作情報は出題しません。</p>
-            <p class="notice">人物の背景や序盤の出来事に触れます。未視聴の方はネタバレにご注意ください。</p>
+            <p>1988〜2000年に展開された旧アニメ版と、原作・人物の基本情報を対象にしています。「提督と旗艦」は旧アニメ版の艦名で出題し、旗艦が変わる場合は時期を明示します。<span lang="en">Die Neue These</span>の制作情報は出題しません。</p>
+            <p class="notice">人物の背景や、本編後半の旗艦・役職にも触れます。未視聴の方はネタバレにご注意ください。</p>
             <details class="sources">
               <summary>参考にしたWikipedia記事</summary>
               <ul id="source-list"></ul>

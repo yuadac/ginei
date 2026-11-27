@@ -55,6 +55,7 @@ select { background: #0e1828; border: 1px solid #435169; color: var(--text); bor
 .primary { background: var(--gold); color: #172031; border: 1px solid var(--gold); border-radius: 7px; font-size: .9rem; font-weight: bold; padding: 13px 23px; transition: background .15s, transform .15s; }
 .primary:hover { background: #f0d9ae; transform: translateY(-1px); }
 .mission .primary { display: flex; width: 100%; justify-content: space-between; margin: 20px 0 12px; }
+.mission .secondary { width: 100%; margin-bottom: 12px; }
 .briefing { padding: 23px 0; font-size: .83rem; }
 .briefing h2 { margin: 5px 0 14px; font-size: 1.15rem; }
 .briefing > p:not(.eyebrow) { color: var(--muted); margin-bottom: 15px; }

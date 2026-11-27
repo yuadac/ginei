@@ -4,10 +4,11 @@ const SOURCES = {
   animation: { title: "銀河英雄伝説 (アニメ)", url: "https://ja.wikipedia.org/wiki/銀河英雄伝説_(アニメ)" },
   novel: { title: "銀河英雄伝説", url: "https://ja.wikipedia.org/wiki/銀河英雄伝説" },
   reinhard: { title: "ラインハルト・フォン・ローエングラム", url: "https://ja.wikipedia.org/wiki/ラインハルト・フォン・ローエングラム" },
-  yang: { title: "ヤン・ウェンリー", url: "https://ja.wikipedia.org/wiki/ヤン・ウェンリー" }
+  yang: { title: "ヤン・ウェンリー", url: "https://ja.wikipedia.org/wiki/ヤン・ウェンリー" },
+  ships: { title: "銀河英雄伝説の登場艦船", url: "https://ja.wikipedia.org/wiki/銀河英雄伝説の登場艦船" }
 };
 
-const CATEGORIES = { animation: "旧アニメ版", world: "原作・世界観", characters: "登場人物" };
+const CATEGORIES = { animation: "旧アニメ版", world: "原作・世界観", characters: "登場人物", flagships: "提督と旗艦" };
 
 // The first choice is the verified answer; the app shuffles all choices for display.
 const QUESTIONS = [
@@ -154,5 +155,185 @@ const QUESTIONS = [
     question: "ヤンが攻略に成功し、名声を高めた難攻不落の要塞は？",
     choices: ["イゼルローン要塞", "ガイエスブルク要塞", "レンテンベルク要塞", "シャーテンブルク要塞"],
     explanation: "ヤンはイゼルローン要塞の攻略に成功しました。この活躍は、彼が同盟の英雄と見なされる大きな理由のひとつです。"
+  },
+  {
+    id: "flagship-reinhard", category: "flagships", source: "ships",
+    question: "旧アニメ版で、ラインハルトが乗り、帝国軍総旗艦となった戦艦は？",
+    choices: ["ブリュンヒルト", "バルバロッサ", "トリスタン", "パーツィバル"],
+    explanation: "ラインハルトの旗艦はブリュンヒルト。白い流線型の艦で、大将昇進時に与えられてから使い続けました。"
+  },
+  {
+    id: "flagship-kircheis", category: "flagships", source: "ships",
+    question: "旧アニメ版で、キルヒアイスの旗艦となった赤い戦艦は？",
+    choices: ["バルバロッサ", "ブリュンヒルト", "ベイオウルフ", "アースグリム"],
+    explanation: "キルヒアイスの旗艦はバルバロッサ。旧アニメ版では、ブリュンヒルトの姉妹艦として描かれる赤い高速戦艦です。"
+  },
+  {
+    id: "flagship-mittermeyer", category: "flagships", source: "ships",
+    question: "旧アニメ版本伝で、ミッターマイヤーの艦隊旗艦として知られる戦艦は？",
+    choices: ["ベイオウルフ", "トリスタン", "ヴィーザル", "ヨーツンハイム"],
+    explanation: "ミッターマイヤーの旗艦はベイオウルフ。旧アニメ版ではトリスタンの姉妹艦で、赤いラインが特徴です。"
+  },
+  {
+    id: "flagship-reuenthal", category: "flagships", source: "ships",
+    question: "旧アニメ版本伝で、ロイエンタールが艦隊旗艦とした戦艦は？",
+    choices: ["トリスタン", "ベイオウルフ", "フォンケル", "クヴァシル"],
+    explanation: "ロイエンタールの旗艦はトリスタン。旧アニメ版では青いラインを持ち、ベイオウルフと対になる艦です。"
+  },
+  {
+    id: "flagship-bittenfeld", category: "flagships", source: "ships",
+    question: "旧アニメ版本伝で、ビッテンフェルト率いる黒色槍騎兵艦隊の旗艦は？",
+    choices: ["ケーニヒス・ティーゲル", "サラマンドル", "ガルガ・ファルムル", "スキールニル"],
+    explanation: "旗艦はケーニヒス・ティーゲルで、「王虎」とも表記されます。旧アニメ版では攻撃力と速度を重視した戦艦です。"
+  },
+  {
+    id: "flagship-wahlen", category: "flagships", source: "ships",
+    question: "旧アニメ版で、ワーレンが艦隊旗艦とした戦艦は？",
+    choices: ["サラマンドル", "スキールニル", "フォルセティ", "ヨーツンハイム"],
+    explanation: "ワーレンの旗艦はサラマンドルで、「火竜」とも表記されます。旧アニメ版ではフォルセティ級の3番艦です。"
+  },
+  {
+    id: "flagship-fahrenheit", category: "flagships", source: "ships",
+    question: "旧アニメ版本伝の第2期以降に登場する、ファーレンハイトの艦隊旗艦は？",
+    choices: ["アースグリム", "フォンケル", "ヴィーザル", "パーツィバル"],
+    explanation: "この時期の旗艦はアースグリムです。アスターテ会戦時の旧アニメ版の乗艦ダルムシュタットとは区別します。"
+  },
+  {
+    id: "flagship-muller", category: "flagships", source: "ships",
+    question: "ローエングラム王朝成立後、ミュラーに下賜された新しい旗艦は？",
+    choices: ["パーツィバル", "リューベック", "バルバロッサ", "ブリュンヒルト"],
+    explanation: "新王朝成立後のミュラーの旗艦はパーツィバルです。それ以前の旗艦はリューベックなので、時期が重要です。"
+  },
+  {
+    id: "flagship-steinmetz", category: "flagships", source: "ships",
+    question: "旧アニメ版で、シュタインメッツが艦隊司令官として乗った旗艦は？",
+    choices: ["フォンケル", "フォルセティ", "アースグリム", "ヴィーザル"],
+    explanation: "シュタインメッツの艦隊旗艦はフォンケル。かつて艦長を務めたブリュンヒルトとは、役割も艦も異なります。"
+  },
+  {
+    id: "flagship-eisenach", category: "flagships", source: "ships",
+    question: "旧アニメ版で、アイゼナッハが艦隊旗艦とした戦艦は？",
+    choices: ["ヴィーザル", "クヴァシル", "フォルセティ", "フォンケル"],
+    explanation: "アイゼナッハの旗艦はヴィーザル。旧アニメ版では縦に扁平な、他の帝国艦とは趣の異なる艦形をしています。"
+  },
+  {
+    id: "flagship-mecklinger", category: "flagships", source: "ships",
+    question: "旧アニメ版で、メックリンガーの艦隊旗艦となる戦艦は？",
+    choices: ["クヴァシル", "ヴィーザル", "スキールニル", "サラマンドル"],
+    explanation: "旧アニメ版の旗艦はクヴァシルです。巡航艦を大きくしたような艦形で、別アニメ版のガンダルヴァとは異なります。"
+  },
+  {
+    id: "flagship-kessler", category: "flagships", source: "ships",
+    question: "旧アニメ版で、帝都防衛司令官になる前のケスラーが使った艦隊旗艦は？",
+    choices: ["フォルセティ", "スキールニル", "サラマンドル", "クヴァシル"],
+    explanation: "ケスラーの艦隊旗艦はフォルセティ。情報処理能力を強化した艦で、同級にはルッツやワーレンの旗艦もあります。"
+  },
+  {
+    id: "flagship-lutz", category: "flagships", source: "ships",
+    question: "旧アニメ版で、ルッツが艦隊旗艦とした戦艦は？",
+    choices: ["スキールニル", "フォルセティ", "ガルガ・ファルムル", "ヨーツンハイム"],
+    explanation: "ルッツの旗艦はスキールニル。旧アニメ版ではフォルセティ級の2番艦で、機動性と攻撃力を重視しています。"
+  },
+  {
+    id: "flagship-rennenkampf", category: "flagships", source: "ships",
+    question: "旧アニメ版で、レンネンカンプが乗る艦隊旗艦は？",
+    choices: ["ガルガ・ファルムル", "ヨーツンハイム", "ケーニヒス・ティーゲル", "フォンケル"],
+    explanation: "レンネンカンプの旗艦はガルガ・ファルムル。旧アニメ版の帝国軍でも特に大きな戦艦のひとつです。"
+  },
+  {
+    id: "flagship-kempff", category: "flagships", source: "ships",
+    question: "旧アニメ版で、ケンプが乗る艦隊旗艦は？",
+    choices: ["ヨーツンハイム", "ガルガ・ファルムル", "フォルセティ", "アースグリム"],
+    explanation: "ケンプの旗艦はヨーツンハイム。旧アニメ版の艦名であり、別アニメ版で使われるガルフピッゲンとは区別します。"
+  },
+  {
+    id: "flagship-merkatz", category: "flagships", source: "ships",
+    question: "旧劇場版『新たなる戦いの序曲』のアスターテ会戦で、メルカッツが乗った旗艦は？",
+    choices: ["ネルトリンゲン", "ヴィルヘルミナ", "ベルリン", "オストマルク"],
+    explanation: "この劇場版での乗艦はネルトリンゲン。のちの独立艦隊やイゼルローン革命軍での乗艦とは、時期と陣営が異なります。"
+  },
+  {
+    id: "flagship-yang", category: "flagships", source: "ships",
+    question: "ヤンが第13艦隊・イゼルローン要塞駐留艦隊の旗艦として使った戦艦は？",
+    choices: ["ヒューベリオン", "ユリシーズ", "トリグラフ", "パトロクロス"],
+    explanation: "この時期のヤンの旗艦はヒューベリオン。新鋭艦トリグラフが配備されても、ヤンは旗艦を変更しませんでした。"
+  },
+  {
+    id: "flagship-attenborough", category: "flagships", source: "ships",
+    question: "ヤン艦隊に配備された新鋭艦のうち、アッテンボローの分艦隊旗艦になった艦は？",
+    choices: ["トリグラフ", "ヒューベリオン", "アガートラム", "マウリア"],
+    explanation: "新鋭艦トリグラフはアッテンボローに任されました。後年の乗艦マサソイトとは区別します。"
+  },
+  {
+    id: "flagship-fischer", category: "flagships", source: "ships",
+    question: "旧アニメ版の第13艦隊時代に、フィッシャーの分艦隊旗艦だった艦は？",
+    choices: ["アガートラム", "シヴァ", "マウリア", "トリグラフ"],
+    explanation: "第13艦隊時代の旗艦はアガートラム。後にフィッシャーが乗るシヴァとは、使用された時期が違います。"
+  },
+  {
+    id: "flagship-nguyen", category: "flagships", source: "ships",
+    question: "旧アニメ版で、グエン・バン・ヒューの分艦隊旗艦は？",
+    choices: ["マウリア", "アガートラム", "トリグラフ", "クリシュナ"],
+    explanation: "旧アニメ版での艦名はマウリアです。原作での表記マウリヤとの違いに注意しましょう。"
+  },
+  {
+    id: "flagship-bucock", category: "flagships", source: "ships",
+    question: "旧アニメ版で、ビュコックが乗り、同盟軍宇宙艦隊総旗艦となった艦は？",
+    choices: ["リオ・グランデ", "アイアース", "パトロクロス", "ディオメデス"],
+    explanation: "ビュコックの旗艦はリオ・グランデ。第5艦隊旗艦から、アムリッツァ会戦後には宇宙艦隊総旗艦になりました。"
+  },
+  {
+    id: "flagship-paetta", category: "flagships", source: "ships",
+    question: "アスターテ会戦で、パエッタが指揮する同盟軍第2艦隊の旗艦は？",
+    choices: ["パトロクロス", "レオニダス", "ペルガモン", "パラミデュース"],
+    explanation: "第2艦隊旗艦はパトロクロス。ヤンも幕僚として乗り、パエッタが負傷した後に指揮を引き継ぎました。"
+  },
+  {
+    id: "flagship-moore", category: "flagships", source: "ships",
+    question: "アスターテ会戦で、ムーアが指揮する同盟軍第6艦隊の旗艦は？",
+    choices: ["ペルガモン", "パトロクロス", "レオニダス", "パラミデュース"],
+    explanation: "ムーアの第6艦隊旗艦はペルガモン。ヤンの友人ラップも、この艦の幕僚でした。"
+  },
+  {
+    id: "flagship-pastore", category: "flagships", source: "ships",
+    question: "アスターテ会戦で、パストーレが指揮する同盟軍第4艦隊の旗艦は？",
+    choices: ["レオニダス", "レオニダスII", "ペルガモン", "パトロクロス"],
+    explanation: "第4艦隊旗艦はレオニダス。旧アニメ版の第11艦隊旗艦レオニダスIIとは別の艦です。"
+  },
+  {
+    id: "flagship-al-salem", category: "flagships", source: "ships",
+    question: "帝国領侵攻作戦で、アル・サレムが指揮する同盟軍第9艦隊の旗艦は？",
+    choices: ["パラミデュース", "ペルーン", "クリシュナ", "バン・グゥ"],
+    explanation: "第9艦隊旗艦はパラミデュース。アル・サレムの負傷後には、副司令官モートンが指揮を引き継ぎます。"
+  },
+  {
+    id: "flagship-legrange", category: "flagships", source: "ships",
+    question: "旧アニメ版のドーリア星域会戦で、ルグランジュの第11艦隊旗艦は？",
+    choices: ["レオニダスII", "レオニダス", "エピメテウス", "ペルガモン"],
+    explanation: "旧アニメ版ではレオニダスIIです。原作では第4艦隊旗艦と同じレオニダスという艦名ですが、旧アニメ版では区別されています。"
+  },
+  {
+    id: "flagship-ulanhu", category: "flagships", source: "ships",
+    question: "旧アニメ版の帝国領侵攻作戦で、ウランフの第10艦隊旗艦は？",
+    choices: ["バン・グゥ", "ペルーン", "クリシュナ", "ケツアルコアトル"],
+    explanation: "旗艦は盤古（バン・グゥ）。旧アニメ版の艦名で、別アニメ版のゲシル・ボグドとは異なります。"
+  },
+  {
+    id: "flagship-borodin", category: "flagships", source: "ships",
+    question: "旧アニメ版の帝国領侵攻作戦で、ボロディンの第12艦隊旗艦は？",
+    choices: ["ペルーン", "バン・グゥ", "パラミデュース", "ケツアルコアトル"],
+    explanation: "ボロディンの旗艦はペルーン。旧アニメ版では長射程砲を装備した戦艦として設定されています。"
+  },
+  {
+    id: "flagship-morton", category: "flagships", source: "ships",
+    question: "旧アニメ版で、モートンが新設の第14艦隊を指揮した際の旗艦は？",
+    choices: ["アキレウス", "ディオメデス", "リオ・グランデ", "パラミデュース"],
+    explanation: "第14艦隊旗艦はアキレウス。モートンが第9艦隊副司令官だった時期とは区別して覚えましょう。"
+  },
+  {
+    id: "flagship-carlsen", category: "flagships", source: "ships",
+    question: "旧アニメ版で、カールセンが指揮する第15艦隊の旗艦は？",
+    choices: ["ディオメデス", "アキレウス", "リオ・グランデ", "パラミデュース"],
+    explanation: "カールセンの第15艦隊旗艦はディオメデス。旧アニメ版では第14艦隊のアキレウスと同時期に建造された艦です。"
   }
 ];
